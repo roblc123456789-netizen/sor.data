@@ -1,0 +1,10 @@
+{
+ "sor": {
+  "title": "СОР",
+  "manifest": "sor/manifest.json"
+ },
+ "soch": {
+  "title": "СОЧ",
+  "manifest": "soch/manifest.json"
+ }
+}
